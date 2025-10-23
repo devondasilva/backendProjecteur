@@ -1,0 +1,9 @@
+# Dépendances
+/node_modules
+
+# Fichiers de log
+npm-debug.log*
+
+# Environnement et secrets
+.env
+/dist
